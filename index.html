@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Davao Medical School Foundation - EHR System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="img/logo.png" alt="logo">
+                </div>
+                <div class="logo-text">
+                    <h1>Davao Medical School Foundation</h1>
+                    <p>Electronic Health Records System</p>
+                </div>
+            </div>
+            <div class="logo-dissolve">
+                    <img src="img/logo.png" alt="logo">
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="sidebar" id="sidebar">
+            <nav>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" data-section="back-to-dashboard">
+                            <i class="fas fa-arrow-left"></i>
+                            <span>Back to Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active" data-section="profile">
+                            <i class="fas fa-user"></i>
+                            <span>Profile</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" data-section="patient-history">
+                            <i class="fas fa-file-medical-alt"></i>
+                            <span>Patient History</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" data-section="intake-output">
+                            <i class="fas fa-clipboard-list"></i>
+                            <span>Intake and Output</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" data-section="medication">
+                            <i class="fas fa-pills"></i>
+                            <span>Medication</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" data-section="doctors-order">
+                            <i class="fas fa-stethoscope"></i>
+                            <span>Doctor's Orders</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" data-section="nurses-notes">
+                            <i class="fas fa-notes-medical"></i>
+                            <span>Nurses Notes</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" data-section="lab-tests">
+                            <i class="fas fa-vial"></i>
+                            <span>Laboratory Tests</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" data-section="health-teachings">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Health Teachings</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content-area">
+            <div class="content-header">
+                <i class="fas fa-users"></i>
+                <h2 id="content-title">Patient Dashboard</h2>
+            </div>
+            
+            <div class="content-body">
+                <!-- Dashboard Section -->
+                <div id="dashboard-section" class="section active">
+                    <!-- <div class="stats-bar">
+                        <div class="stat-card">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">Total Patients</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">1</div>
+                            <div class="stat-label">Active Cases</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">12</div>
+                            <div class="stat-label">Records Updated</div>
+                        </div>
+                    </div> -->
+
+                    <div class="search-bar">
+                        <input type="text" class="search-input" placeholder="Search patients..." id="searchInput">
+                    </div>
+
+                    <div class="patients-grid" id="patientsGrid">
+                        <!-- Patient cards will be dynamically generated -->
+                    </div>
+                </div>
+
+                <!-- Patient Details Section -->
+                <div id="patient-details" class="section">
+                    <div class="detail-card">
+                        <div class="detail-header">
+                            <i class="fas fa-user-circle"></i>
+                            <h3>Patient Profile</h3>
+                        </div>
+                        <div class="detail-grid" id="profileGrid">
+                            <!-- Profile details will be dynamically populated -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Other Sections -->
+                <div id="other-sections" class="section">
+                    <div class="detail-card">
+                        <div class="detail-header">
+                            <i class="fas fa-info-circle"></i>
+                            <h3 id="section-title">Section Content</h3>
+                        </div>
+                        <div id="section-content">
+                            <p>Select a section to view detailed information.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
